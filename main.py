@@ -1,4 +1,4 @@
-"""Flour Paw Prints at Midnight — entry for A Cat Secretly Running a Christmas Bakery.
+"""The Mice Work for Her Now — entry for A Cat Secretly Running a Christmas Bakery.
 
 Writes the bundled picture to $MAKEFUN_OUTPUT_DIR/entry.png
 (or /output/entry.png when the variable is unset).
@@ -10,7 +10,7 @@ import shutil
 import struct
 import sys
 
-TITLE = "Flour Paw Prints at Midnight"
+TITLE = "The Mice Work for Her Now"
 MAX_BYTES = 1_048_576
 EXPECTED = (1024, 1024)
 
