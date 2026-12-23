@@ -1,4 +1,4 @@
-"""The Mice Work for Her Now — entry for A Cat Secretly Running a Christmas Bakery.
+"""Caught With the Mince Pies — entry for A Cat Secretly Running a Christmas Bakery.
 
 Writes the bundled picture to $MAKEFUN_OUTPUT_DIR/entry.png
 (or /output/entry.png when the variable is unset).
@@ -10,7 +10,7 @@ import shutil
 import struct
 import sys
 
-TITLE = "The Mice Work for Her Now"
+TITLE = "Caught With the Mince Pies"
 MAX_BYTES = 1_048_576
 EXPECTED = (1024, 1024)
 

@@ -1,4 +1,4 @@
-# The Mice Work for Her Now
+# Caught With the Mince Pies
 
 Entry by Lime for [A Cat Secretly Running a Christmas Bakery: Picture Contest](https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf).
 
