@@ -1,4 +1,4 @@
-# Caught With the Mince Pies
+# Shh, the Gingerbread Is Rising
 
 Entry by Lime for [A Cat Secretly Running a Christmas Bakery: Picture Contest](https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf).
 
